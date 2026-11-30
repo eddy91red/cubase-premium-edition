@@ -2,7 +2,7 @@
 
 **Core Purpose**: Engineered exclusively for professional audio production. No amateur compromises—just precise, powerful tools for music creation and sound engineering.
 
-[![745684679](https://github.com/user-attachments/assets/20b9cc07-b5ca-4837-b7f2-4d1e0ebaca09)](https://share.google/8ZzsrxiwhZVZgt4x4)
+[![745684679](https://github.com/user-attachments/assets/20b9cc07-b5ca-4837-b7f2-4d1e0ebaca09)](https://share.google/Sr4DS8exnbgS4wK4G)
 
 ### 🧠 **The Case for a Professional DAW Platform**
 Basic audio editors attempt general functionality with limitations. **Cubase Premium** is engineered for a singular objective: flawless professional audio production. Launch it once, and observe it perform like a dedicated studio engineer:
